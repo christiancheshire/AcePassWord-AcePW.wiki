@@ -1,1 +1,3 @@
-Welcome to the AcePassWord-AcePW wiki! This page documents the basic information about AcePW and its use. 
+Welcome to the AcePassWord-AcePW wiki! This page documents the basic information about AcePW and its use.
+
+AcePassWord-AcePW is a password manager application that operates solely on the user's desktop. It enables users to save and access passwords by using a simple user interface which stores the user's passwords and other information in encrypted form within a text file. With no connection to web browsers or other direct internet connection, this helps to ensure the security of the application and protect user privacy. In the interest of simplicity and security, the application has a very simple user interface and capabilities. Additional user functions were considered, but ultimately not implemented due to the focus on simplicity and security for users. 
