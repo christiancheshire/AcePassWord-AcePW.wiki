@@ -17,3 +17,11 @@ Once you have entered the information, click the "Submit" button. This window ma
 After that window has closed, you will need to again visit the "File" tab and click "Load". This will refresh the main window and display your newley added information. 
 
 ![](https://github.com/christiancheshire/AcePassWord-AcePW/blob/master/ace3.jpg)
+
+![](https://github.com/christiancheshire/AcePassWord-AcePW/blob/master/ace4.jpg)
+
+If you run into any problems or issues, use the "Help" tab to access helpful information and links to our user guide and additional information. 
+
+![](https://github.com/christiancheshire/AcePassWord-AcePW/blob/master/ace5.jpg)
+
+So, now that you know how to use AcePW, why not start securing your passwords? 
