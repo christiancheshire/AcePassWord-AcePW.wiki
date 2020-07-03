@@ -7,7 +7,7 @@ Last Updated: July 2, 2020
 
 **IMPORTANT**
 
-Please read this End-User license agreement before agreeing to the terms of service, downloading, or utilizing the Ace Password Manager ("Application"). By clicking "I Agree", by downloading, or using the Application, you are agreeing to be bound by the terms and conditions of this Agreement. If you do not agree with the terms and conditions provided, do not click "I Agree", and do not download or use the Application.
+Please read this End-User license agreement before agreeing to the terms of service, downloading, or utilizing the Ace Password Manager ("Application"). By clicking "I Agree", by downloading, or using the Application, you are agreeing to be bound by the terms and conditions of this Agreement. If you do not agree with the terms and conditions provided, do not click "I Agree", and/or do not download or use the Application.
 
 **License**
 
